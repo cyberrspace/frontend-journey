@@ -46,10 +46,27 @@ console.log(fruit2);
 price = "free";
 console.log(price);
 
-LINE 3 WILL PRINT: fruit;
+LINE 3 WILL PRINT: mango;
 LINE 5 WILL PRINT: Price: 1000;
-LINE 7 WILL PRINT: mango + es;
+LINE 7 WILL PRINT: mangoes;
 LINE 9 WILL PRINT: free; 
 
 The code will run without any error because on line 1 const is used for variable fruit and it is not resued in the other part of the code, also, let is assigned to variable price and it is recalled in other part of the code which is right to reassign another value to a variable own by let. 
 
+EXAMPLE 3
+const birthYear = 1995;
+const currentYear = 2026;
+const age = currentYear - birthYear;
+console.log(`I am ${age} years old`); 
+
+Lesson 2
+DATA TYPES
+1. STRING 
+2. NUMBERS
+3. BOOLEAN = true or false
+4. BIGINT
+5. UNDEFINED = no value has been given yet 
+6. SYMBOLS = id
+7. null = empty on purpose
+8. git add will add the new file
+9. git commit will stage the newly added files
